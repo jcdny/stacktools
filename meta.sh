@@ -21,7 +21,7 @@ fi
 
 for a in ${INC}/202*-*; do
     if [ -d $a ]; then
-        if [ -f $a/meta.csv ]; then
+        if [ -s $a/meta.csv ]; then
             echo "$a meta.csv exists"
         else
             echo "$a generating meta.csv"
